@@ -22,6 +22,12 @@ track their active rentals with a live countdown and bring back a lost rental ve
 
 ---
 
+## Support
+
+This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
+
+<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
+
 ## Features
 
 | | |
@@ -240,12 +246,6 @@ pnpm build
 `pnpm dev` opens a browser preview with mock data.
 
 </details>
-
-## Support
-
-This project is free and will stay that way. If it saved you some time and you'd like to say thanks, you can buy me a coffee. Most of what comes in is passed on to stray animals, children fighting cancer and women affected by violence, so even a small coffee goes a long way.
-
-<a href="https://buymeacoffee.com/vezironidev"><img src=".github/assets/bmc-button.svg" alt="Buy me a coffee" height="48"></a>
 
 ## License
 
